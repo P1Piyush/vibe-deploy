@@ -1,0 +1,11 @@
+{
+  "name": "vibe-deploy",
+  "version": "1.0.0",
+  "description": "Zero-config CLI to deploy React/Node apps.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
